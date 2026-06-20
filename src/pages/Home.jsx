@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { cars } from "../data/cars";
-import "./home.css";
+
 
 function Home() {
   const [search, setSearch] = useState("");
